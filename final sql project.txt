@@ -1,0 +1,75 @@
+final sql project:
+
+content:
+1)customer table
+2)login table
+3)categories table
+4)products table
+5)order's table
+6)orders_details table
+7)payment table
+8)shipping table
+9)reviews table
+10) admin table
+
+scenario:
+
+Show all customers /
+
+Show customers from Chennai /
+
+Count total customers /
+
+Find highest order amount /
+
+Show total sales /
+
+Show products with stock < 10 /
+
+Show customers who placed orders /
+
+Show customer + order details /
+
+Show customer + payment details /
+
+Show products with category name /
+
+Count orders per customer
+
+Find top 3 customers
+
+Show average product price
+
+Show total revenue per category
+
+Show orders placed in February
+
+Show customers who never ordered
+
+Update product stock
+
+Delete inactive customer
+
+Show products with rating 5
+
+Show latest order
+
+Show payment method wise total
+
+Show customers who gave reviews
+
+Show highest rated product
+
+Show shipping status pending
+
+Show admin list
+
+Find duplicate city customers
+
+Show monthly sales
+
+Show order details with product name
+
+Show customers with more than 2 orders
+
+Create a view for customer summary
